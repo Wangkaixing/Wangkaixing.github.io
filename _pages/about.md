@@ -24,7 +24,8 @@ Publications
   Asiacrypt 2024 <br />
   Binwu Xiang, Jiang Zhang, **Kaixing Wang**, Yi Deng，Dengguo Feng <br />
 
-- Improved FHE Bootstrapping and Its Applications in Privacy Preserving Inference of Discretized Neural Networks. (to be submitted)<br />
+- Improved FHE Bootstrapping and Its Applications in Privacy Preserving Inference of Discretized Neural Networks.<br />
+  IET information security 2025<br />
   **Kaixing Wang**, Binwu Xiang, Jiang Zhang<br />
  
 
