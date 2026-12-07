@@ -9,9 +9,9 @@ redirect_from:
 
 I completed my master's degree in Electronic Information at the [University of Chinese Academy of Sciences (UCAS)](https://english.ucas.ac.cn/) in 2025. During my graduate studies, I worked at the [State Key Laboratory of Cryptology](https://sca.gov.cn/sca/ztpd/qgzdsys.shtml) under the supervision of [Jiang Zhang](https://dblp.org/pid/94/2739-1.html). I received my bachelor's degree in Computer Science from [Xiamen University](https://en.xmu.edu.cn/) in 2022.
 
-My research interests include fully homomorphic encryption and privacy-preserving machine learning.
+My research interests include cryptography and fully homomorphic encryption. I also have a personal interest in Bitcoin, blockchain systems, decentralized exchanges (DEXs), and decentralized finance (DeFi).
 
-[Download my CV](/files/cv.pdf) · [Email me](mailto:ucaswkx@gmail.com) · [GitHub](https://github.com/Wangkaixing) · [ORCID](https://orcid.org/0009-0008-2259-1354)
+[CV](/files/cv.pdf) · [Email me](mailto:ucaswkx@gmail.com) · [GitHub](https://github.com/Wangkaixing) · [ORCID](https://orcid.org/0009-0008-2259-1354)
 
 ## Education
 
