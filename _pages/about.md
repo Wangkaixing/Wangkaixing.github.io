@@ -22,11 +22,11 @@ Publications
 ======
 - NTRU-based Bootstrapping for MK-FHEs without using Overstretched Parameters.<br />
   Asiacrypt 2024 <br />
-  Binwu Xiang, Jiang Zhang, **Kaixing Wang**, Yi Deng，Dengguo Feng <br />
+  Binwu Xiang, Jiang Zhang, **Kaixing Wang**, Yi Deng，and Dengguo Feng <br />
 
 - Improved FHE Bootstrapping and Its Applications in Discretized Neural Networks.<br />
   IET information security 2025<br />
-  **Kaixing Wang**, Binwu Xiang, Jiang Zhang<br />
+  **Kaixing Wang**, Binwu Xiang, Jiang Zhang, Yi Deng, and Dengguo Feng<br />
  
 
 
