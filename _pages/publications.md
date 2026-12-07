@@ -5,26 +5,6 @@ permalink: /publications/
 author_profile: true
 ---
 
-<!-- {% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+1. **Kaixing Wang**, Binwu Xiang, Jiang Zhang, Yi Deng, and Dengguo Feng. “Improved FHE Bootstrapping and Its Applications in Discretized Neural Networks.” *IET Information Security*, 2025. [DOI](https://doi.org/10.1049/ise2/7097351)
 
-
-{% include base_path %}
-
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %} -->
-
-
-### Publication 
-- NTRU-based Bootstrapping for MK-FHEs without using Overstretched Parameters.  Asiacrypt 2024<br />
-  Binwu Xiang, Jiang Zhang, **Kaixing Wang**, Yi Deng, Dengguo Feng <br />
-  <!--  -->
-
-### In submission 
-- Improved FHE Bootstrapping and Its Applications in Privacy Preserving Inference of Discretized Neural Networks. (to be submitted)<br />
-  **Kaixing Wang**, Binwu Xiang, Jiang Zhang<br />
-  <!-- Theoretical Computer Science, 2024 -->
-
-
+2. Binwu Xiang, Jiang Zhang, **Kaixing Wang**, Yi Deng, and Dengguo Feng. “NTRU-Based Bootstrapping for MK-FHEs Without Using Overstretched Parameters.” *ASIACRYPT*, 2024. [DOI](https://doi.org/10.1007/978-981-96-0875-1_8) · [Code](https://github.com/SKLC-FHE/MKFHE)

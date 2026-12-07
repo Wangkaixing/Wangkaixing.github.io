@@ -9,17 +9,17 @@ main:
   # - title: "Teaching"
   #   url: /teaching/    
     
-  - title: "Portfolio"
+  - title: "Research & Software"
     url: /portfolio/
         
   # - title: "Blog Posts"
   #   url: /year-archive/
     
   - title: "CV"
-    url: http://wangkaixing.github.io/files/cv.pdf
+    url: /files/cv.pdf
 
   - title: "CV(中文)"
-    url: http://wangkaixing.github.io/files/cv_ch.pdf
+    url: /files/cv_ch.pdf
     
   # - title: "Guide"
   #   url: /markdown/

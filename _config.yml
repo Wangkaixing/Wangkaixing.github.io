@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Kaixing Wang(汪楷星)"
 title_separator          : "-"
 name                     : &name "Kaixing Wang"
-description              : &description "personal description"
+description              : &description "Kaixing Wang | Fully homomorphic encryption and privacy-preserving computation"
 url                      : https://wangkaixing.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Wangkaixing/Wangkaixing.github.io"
@@ -24,7 +24,7 @@ author:
   avatar           : "wkx_jz.jpg"
   name             : "Kaixing Wang"
   pronouns         : # example: "she/her"  
-  bio              : "Master student in UCAS"
+  bio              : "FHE and privacy-preserving computation researcher"
   location         : "Beijing, China"
   employer         : 
   uri              : # URL
@@ -34,7 +34,7 @@ author:
   arxiv            : # URL - Update with the correct link to your profile
   googlescholar    : #"https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
   impactstory      : # URL
-  orcid            : https://orcid.org/my-orcid?orcid=0009-0008-2259-1354
+  orcid            : https://orcid.org/0009-0008-2259-1354
   semantic         : # URL
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   researchgate     : # URL
