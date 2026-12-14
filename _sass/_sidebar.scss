@@ -95,7 +95,9 @@
     max-width: 175px;
     border-radius: 50%;
     object-fit: cover;
-    object-position: center 62%;
+    object-position: center;
+    transform: scale(2.4);
+    clip-path: circle(20.83% at center);
 
     @include breakpoint($large) {
       width: 175px;
